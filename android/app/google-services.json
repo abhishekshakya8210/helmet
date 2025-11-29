@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "534874319289",
+    "project_id": "helmet-26af7",
+    "storage_bucket": "helmet-26af7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534874319289:android:0eda9fefd3b12ae26c2e68",
+        "android_client_info": {
+          "package_name": "com.example.helmet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1IfCJr56_8N1l0PD6HdwylwJ_az8ZHrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
