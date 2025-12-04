@@ -2,25 +2,26 @@ import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:helmet/chat/chatui.dart';
 import 'package:helmet/chekbox_radiobox/checkscreen.dart';
-import 'package:helmet/crudopration/create.dart';
-import 'package:helmet/firebaseauthanti/login.dart';
-import 'package:helmet/firebaseauthanti/splash.dart';
+import 'package:helmet/loginauthatication/create.dart';
 import 'package:helmet/flag/flagwithnumber.dart';
 import 'package:helmet/interviewquetion/Loginotp.dart';
 import 'package:helmet/interviewquetion/otpvarificaion.dart';
 import 'package:helmet/interviewquetion/signup.dart';
 import 'package:helmet/interviewquetion/undifine.dart';
+import 'package:helmet/newcrudstyle/creation.dart';
 import 'package:helmet/paynew/payment.dart';
 import 'package:helmet/provider/api_1provider.dart';
 import 'package:helmet/provider/loginprovider.dart';
 import 'package:helmet/providerscreen/api_1.dart';
 import 'package:helmet/provider/countprovider.dart';
 import 'package:helmet/provider/slideprovider.dart';
+import 'package:helmet/providerscreen/apiwithshareprafrence.dart';
 import 'package:helmet/providerscreen/asm.dart';
 import 'package:helmet/providerscreen/cartomscreen.dart';
 import 'package:helmet/providerscreen/diya.dart';
 import 'package:helmet/providerscreen/dumiapi.dart';
 import 'package:helmet/providerscreen/dumy2.dart';
+import 'package:helmet/providerscreen/loginotpscreaan.dart';
 import 'package:helmet/providerscreen/massagescreen.dart';
 import 'package:helmet/providerscreen/newcomponent.dart';
 import 'package:helmet/providerscreen/objects.dart';
@@ -29,7 +30,6 @@ import 'package:helmet/providerscreen/pro2.dart';
 import 'package:helmet/providerscreen/product.dart';
 import 'package:helmet/providerscreen/screen_1.dart';
 import 'package:helmet/providerscreen/slid.dart';
-import 'package:helmet/realtimedatabase/data.dart';
 import 'package:helmet/serachiteams/searchscreen.dart';
 import 'package:helmet/sharefrefrence/new.dart';
 import 'package:helmet/sharefrefrence/sharep.dart';
@@ -69,7 +69,10 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:Newcomponent()
+      home:Creation()
+      //Createscreen()
+      //Apiwithshareprafrence()
+      //Newcomponent()
       //Objext()
       //Product1()
      // Diya()//////////////////// this api is very good api and i am very happy to use it
