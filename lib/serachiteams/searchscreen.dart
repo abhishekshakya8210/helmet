@@ -117,7 +117,7 @@ class _SearchScreenState extends State<SearchScreen> {
   @override
   void initState() {
     super.initState();
-    abhishek = _allusers; // show all initially
+    abhishek = _allusers; 
   }
 
   void _runfilter(String enteredKeyword) {

@@ -10,8 +10,10 @@ import 'package:helmet/interviewquetion/signup.dart';
 import 'package:helmet/interviewquetion/undifine.dart';
 import 'package:helmet/newcrudstyle/creation.dart';
 import 'package:helmet/paynew/payment.dart';
+import 'package:helmet/practiceapiandmanythinks/mcsquere.dart';
 import 'package:helmet/provider/api_1provider.dart';
 import 'package:helmet/provider/loginprovider.dart';
+import 'package:helmet/provider/mcsquerprovider.dart';
 import 'package:helmet/providerscreen/api_1.dart';
 import 'package:helmet/provider/countprovider.dart';
 import 'package:helmet/provider/slideprovider.dart';
@@ -34,7 +36,9 @@ import 'package:helmet/serachiteams/searchscreen.dart';
 import 'package:helmet/sharefrefrence/new.dart';
 import 'package:helmet/sharefrefrence/sharep.dart';
 import 'package:helmet/someapi/loginwithcode.dart';
+import 'package:helmet/uipart/cheking.dart';
 import 'package:helmet/uipart/goodlooking.dart';
+import 'package:helmet/uiusinglogic/sliditon.dart';
 import 'package:helmet/whataap/whatapp.dart';
 import 'package:provider/provider.dart';
 
@@ -62,14 +66,19 @@ class MyApp extends StatelessWidget {
       ChangeNotifierProvider(create: (_)=>Countprovider()),
       ChangeNotifierProvider(create: (_)=>Slideprovider()),
       ChangeNotifierProvider(create: (_)=>Api1provider()),
-      ChangeNotifierProvider(create: (_)=>Loginprovider())
+      ChangeNotifierProvider(create: (_)=>Loginprovider()),
+      ChangeNotifierProvider(create: (_)=>Mcsquerprovider()),
+      ChangeNotifierProvider(create: (_)=>Slideprovider()),
     ],
     child: MaterialApp(
       title: 'Flutter Demo',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home:Creation()
+      home:Cheking()
+      //Sliditon()
+      //Mcsquere()
+      //Creation()
       //Createscreen()
       //Apiwithshareprafrence()
       //Newcomponent()
